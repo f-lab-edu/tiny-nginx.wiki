@@ -26,6 +26,7 @@ $ gcloud projects add-iam-policy-binding <<project-id>> \
 --member "serviceAccount:<<service-account-name>>@<<project-id>>.iam.gserviceaccount.com" \
 --role "roles/owner"
 --role "roles/storage.admin"
+--role "roles/container.admin"
 ```
 
 2. 로컬에 다운 받아진 key.json 파일을 base64 방식으로 인코딩 합니다. 여기서 출력된 문자열은 잘 저장해 둡니다.
